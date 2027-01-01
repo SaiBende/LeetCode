@@ -7,6 +7,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/SaiBende/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0064-minimum-path-sum](https://github.com/SaiBende/LeetCode/tree/main/0064-minimum-path-sum/) | Medium |
+| [0169-majority-element](https://github.com/SaiBende/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0198-house-robber](https://github.com/SaiBende/LeetCode/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/SaiBende/LeetCode/tree/main/0213-house-robber-ii/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/SaiBende/LeetCode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
@@ -19,6 +20,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/SaiBende/LeetCode/tree/main/0001-two-sum/) | Easy |
+| [0169-majority-element](https://github.com/SaiBende/LeetCode/tree/main/0169-majority-element/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -26,6 +28,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/SaiBende/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SaiBende/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -82,4 +85,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/SaiBende/LeetCode/tree/main/0547-number-of-provinces/) | Medium |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/SaiBende/LeetCode/tree/main/0169-majority-element/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/SaiBende/LeetCode/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/SaiBende/LeetCode/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
